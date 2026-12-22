@@ -62,6 +62,7 @@ img{max-width:100%}
 .meta{margin:0 0 18px;color:var(--muted);font-size:15px}
 .contact{margin:0 0 24px;font-size:15px;color:var(--ink-soft)}
 .contact .dot{color:var(--line);margin:0 8px}
+.contact a{white-space:nowrap}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
 .btn{
   display:inline-block;padding:11px 20px;border-radius:10px;
