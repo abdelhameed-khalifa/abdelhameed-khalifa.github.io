@@ -79,6 +79,7 @@ img{max-width:100%}
 
 /* sections */
 section{margin-bottom:44px}
+section[id]{scroll-margin-top:84px}
 section:last-child{margin-bottom:0}
 h2{
   margin:0 0 18px;font-size:13px;font-weight:700;letter-spacing:.12em;
