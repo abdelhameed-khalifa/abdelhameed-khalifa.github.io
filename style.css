@@ -309,3 +309,95 @@ html[dir="rtl"] .hero-in{max-width:860px}
   .card .art,.cert-card .thumb{display:none}
   a{color:#000;text-decoration:none}
 }
+
+/* ===== Executive Portfolio Upgrade ===== */
+
+.impact-section {
+  padding: 65px 0;
+  background: #f7f8fa;
+  border-bottom: 1px solid #e5e8ee;
+}
+
+.impact-section .eyebrow {
+  color: #a77c2d;
+  margin-bottom: 8px;
+}
+
+.impact-section h2 {
+  margin-bottom: 28px;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.impact-card {
+  background: #fff;
+  border: 1px solid #e5e8ee;
+  border-top: 3px solid #c9a24a;
+  border-radius: 14px;
+  padding: 26px 16px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(10,26,47,.04);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(10,26,47,.09);
+}
+
+.impact-card strong {
+  display: block;
+  color: #0a1a2f;
+  font-size: clamp(27px, 4vw, 39px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.impact-card span {
+  display: block;
+  margin-top: 9px;
+  color: #667085;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .impact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .impact-card {
+    padding: 22px 10px;
+  }
+
+  .impact-section {
+    padding: 48px 0;
+  }
+}
+
+/* Better focus and accessibility */
+
+a:focus-visible {
+  outline: 3px solid #c9a24a;
+  outline-offset: 4px;
+}
+
+.btn {
+  min-height: 46px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
