@@ -471,3 +471,10 @@ html[dir="rtl"] .hero-in{max-width:var(--max)}
 @media print{
   .hero-photo{display:none!important}
 }
+
+/* ===== WhatsApp card in Contact, next to Email (Dec 25, 2026) ===== */
+
+.wa-item{border-color:rgba(37,211,102,.42);background:rgba(37,211,102,.06)}
+.wa-item:hover{border-color:#25d366;background:rgba(37,211,102,.12)}
+.ci-ico{width:13px;height:13px;flex:0 0 auto;fill:#25d366;margin-inline-end:6px}
+.wa-item .ci-label{display:inline-flex;align-items:center}
