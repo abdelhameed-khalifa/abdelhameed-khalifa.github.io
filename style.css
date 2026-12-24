@@ -444,3 +444,30 @@ a:focus-visible {
   .cv-sticky{display:none!important}
   .avail{border:1px solid #bbb;background:none;color:#000}
 }
+
+/* ===== Hero portrait (Dec 25, 2026) ===== */
+
+.hero-in{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;
+  gap:52px;align-items:center;max-width:var(--max);
+}
+html[dir="rtl"] .hero-in{max-width:var(--max)}
+.hero-copy{min-width:0}
+.hero-photo{margin:0;justify-self:end}
+.hero-photo img{
+  display:block;width:300px;height:300px;border-radius:50%;object-fit:cover;
+  border:3px solid var(--gold);
+  box-shadow:0 20px 46px rgba(0,0,0,.38);
+  background:var(--navy-3);
+}
+
+@media (max-width:980px){
+  .hero-in{grid-template-columns:1fr;gap:20px;justify-items:center}
+  .hero-copy{width:100%}
+  .hero-photo{order:-1;justify-self:center}
+  .hero-photo img{width:150px;height:150px;border-width:2px}
+}
+
+@media print{
+  .hero-photo{display:none!important}
+}
