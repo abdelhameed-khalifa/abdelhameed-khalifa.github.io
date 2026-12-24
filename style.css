@@ -401,3 +401,46 @@ a:focus-visible {
     animation-duration: .01ms !important;
   }
 }
+
+/* ===== Availability line, verify links, sticky CV (Dec 24, 2026) ===== */
+
+.place{margin:20px 0 12px}
+
+.avail{
+  display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin:0 0 26px;padding:9px 16px;
+  border:1px solid rgba(201,162,74,.45);border-radius:999px;
+  background:rgba(201,162,74,.10);
+  color:var(--gold-2);font-size:14px;font-weight:600;line-height:1.45;
+}
+
+.cert-card .verify{
+  display:inline-flex;align-items:center;gap:4px;
+  margin:7px 0 0;padding-bottom:1px;
+  font-size:12px;font-weight:700;letter-spacing:.02em;
+  color:var(--navy-3);border-bottom:1px solid rgba(201,162,74,.55);
+}
+.cert-card .verify::after{content:"\2197";font-size:11px;line-height:1}
+.cert-card .verify:hover{color:var(--gold);border-bottom-color:var(--gold)}
+
+.cv-sticky{display:none}
+
+@media (max-width:720px){
+  .cv-sticky{
+    position:fixed;inset-inline:0;bottom:0;z-index:60;
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));
+    background:linear-gradient(180deg,rgba(10,26,47,.97),rgba(10,26,47,.99));
+    border-top:1px solid rgba(201,162,74,.55);
+    color:var(--gold);font-size:15px;font-weight:700;
+    box-shadow:0 -8px 22px rgba(10,26,47,.18);
+  }
+  .cv-sticky:hover{color:var(--gold-2)}
+  .cv-sticky::before{content:"\2193";font-weight:800}
+  body{padding-bottom:78px}
+}
+
+@media print{
+  .cv-sticky{display:none!important}
+  .avail{border:1px solid #bbb;background:none;color:#000}
+}
