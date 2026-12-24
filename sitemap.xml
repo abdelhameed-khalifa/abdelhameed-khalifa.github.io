@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://abdelhameed-khalifa.github.io/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/"/>
@@ -12,11 +12,137 @@
   </url>
   <url>
     <loc>https://abdelhameed-khalifa.github.io/ar.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/ar.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/operations-manager.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/operations-manager.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/operations-manager-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/operations-manager.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/operations-manager-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/operations-manager-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/operations-manager.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/operations-manager.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/supply-chain.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/supply-chain.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/supply-chain-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/supply-chain.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/supply-chain-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/supply-chain-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/supply-chain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/supply-chain.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/catering-supervisor.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/catering-supervisor.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/catering-supervisor-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/catering-supervisor.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/catering-supervisor-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/catering-supervisor-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/catering-supervisor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/catering-supervisor.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/food-and-beverage.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/food-and-beverage.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/food-and-beverage-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/food-and-beverage.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/food-and-beverage-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/food-and-beverage-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/food-and-beverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/food-and-beverage.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/storekeeper.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/storekeeper.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/storekeeper-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/storekeeper.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/storekeeper-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/storekeeper-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/storekeeper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/storekeeper.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/administrative-assistant.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/administrative-assistant.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/administrative-assistant-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/administrative-assistant.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/administrative-assistant-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/administrative-assistant-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/administrative-assistant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/administrative-assistant.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/soft-services.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/soft-services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/soft-services-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/soft-services.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/soft-services-ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/soft-services-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/soft-services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/soft-services.html"/>
   </url>
 </urlset>

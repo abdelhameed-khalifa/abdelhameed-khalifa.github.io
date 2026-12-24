@@ -478,3 +478,12 @@ html[dir="rtl"] .hero-in{max-width:var(--max)}
 .wa-item:hover{border-color:#25d366;background:rgba(37,211,102,.12)}
 .ci-ico{width:13px;height:13px;flex:0 0 auto;fill:#25d366;margin-inline-end:6px}
 .wa-item .ci-label{display:inline-flex;align-items:center}
+
+/* ---------- v9: role pages ---------- */
+.crumb{margin:0 0 22px;font-size:13px;color:#a9b8c9}
+.crumb a{color:var(--gold-2)}
+.crumb a:hover{color:#fff}
+.card-link{display:inline-block;margin-top:14px;font-weight:700;font-size:14px;color:var(--navy-3)}
+.card-link::after{content:"\00a0\2192"}
+html[dir="rtl"] .card-link::after{content:"\00a0\2190"}
+.card-link:hover{color:var(--gold)}
