@@ -33,7 +33,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
+<script>try{var t=localStorage.getItem("ah-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,6 +107,11 @@
       <a href="ar.html#specialisms">التخصصات</a>
       <a href="ar.html#certificates">الشهادات</a>
       <a href="ar.html#contact">تواصل</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch between light and dark mode" aria-pressed="false" title="Light / dark">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg>
+      </button>
+
       <a class="lang" href="administrative-assistant.html" lang="en" hreflang="en">English</a>
     </nav>
   </div>
@@ -153,7 +159,7 @@
           <li>تنسيق الجداول وفرق الخدمة والمهام المشتركة بين الأقسام.</li>
           <li>إبقاء الإدارة على اطلاع بملخصات مكتوبة وواضحة.</li>
           <li>إكسل متقدم: Power Query والدوال ولوحات المعلومات للتقارير.</li>
-          <li>العمل بالعربية والإنجليزية بمستوى إنجليزي جيد في العمل.</li>
+          <li>العمل بالعربية والإنجليزية بمستوى إنجليزي متوسط في العمل.</li>
       </ul>
     </div>
   </section>
@@ -316,5 +322,12 @@
 </footer>
 
 <a class="cv-sticky" href="assets/cv/Abdelhameed-CV-AR.pdf" download>تحميل السيرة الذاتية</a>
+<script>
+(function(){var b=document.getElementById('themeToggle');if(!b)return;
+function s(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.setAttribute('aria-pressed',d?'true':'false');}
+s();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
+if(d){document.documentElement.removeAttribute('data-theme');}else{document.documentElement.setAttribute('data-theme','dark');}
+try{localStorage.setItem('ah-theme',d?'light':'dark');}catch(e){}s();});})();
+</script>
 </body>
 </html>

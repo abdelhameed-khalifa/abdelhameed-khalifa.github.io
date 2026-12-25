@@ -561,3 +561,87 @@ html[dir="rtl"] .qr-cta{padding:8px 8px 8px 14px}
   html[dir="rtl"] .nav{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent);
        mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent)}
 }
+
+/* ===== v12: hero areas, projects, focus row, theme toggle (Dec 25, 2026) ===== */
+
+.hero-areas{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px;padding:0}
+.hero-areas li{font-size:13.5px;font-weight:600;color:#dbe4ef;border:1px solid rgba(201,162,74,.45);background:rgba(201,162,74,.08);border-radius:999px;padding:6px 13px}
+.lede-strong{font-weight:700;color:#fff;margin-bottom:0}
+
+.focus-row{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 26px;padding:0}
+.focus-row li{font-size:13px;font-weight:700;color:#7a5a1c;background:var(--gold-soft);border:1px solid rgba(201,162,74,.4);border-radius:999px;padding:5px 12px}
+
+/* projects */
+.proj-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:22px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.proj-media{margin:0;background:var(--navy);border-bottom:1px solid var(--line);aspect-ratio:320/150}
+.proj-media svg,.proj-media img{display:block;width:100%;height:100%}
+.proj-media img{object-fit:cover}
+.proj-body{padding:22px 22px 24px}
+.proj-badge{display:inline-block;margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#7a5a1c;background:var(--gold-soft);border:1px solid rgba(201,162,74,.4);border-radius:999px;padding:4px 10px}
+html[dir="rtl"] .proj-badge{letter-spacing:0}
+.proj h3{margin:0 0 14px;font-size:18px;font-weight:700;color:var(--navy);line-height:1.35}
+.proj-spec{margin:0;display:grid;gap:12px}
+.proj-spec dt{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0}
+html[dir="rtl"] .proj-spec dt{letter-spacing:0}
+.proj-spec dd{margin:3px 0 0;font-size:14.5px;color:var(--ink-2);line-height:1.6}
+@media (min-width:900px){.proj-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* theme toggle */
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid rgba(201,162,74,.55);background:transparent;color:var(--gold);cursor:pointer;padding:0;flex:0 0 auto}
+.theme-toggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .ico-moon{display:none}
+html[data-theme="dark"] .theme-toggle .ico-moon{display:block}
+html[data-theme="dark"] .theme-toggle .ico-sun{display:none}
+.theme-toggle:hover{background:var(--gold);color:var(--navy)}
+
+/* ===== dark mode ===== */
+html[data-theme="dark"]{color-scheme:dark;
+  --paper:#0a1a2f;--paper-2:#0c2140;--ink:#eef3f9;--ink-2:#c3d0de;--muted:#93a5ba;--line:#1e3a5c;
+  --navy:#0a1a2f;--navy-3:#3f74ad;--gold-soft:rgba(201,162,74,.16);
+}
+html[data-theme="dark"] body{background:#0a1a2f;color:var(--ink)}
+html[data-theme="dark"] .band.alt{background:#0c2140;border-color:var(--line)}
+html[data-theme="dark"] .impact-section{background:#0c2140;border-color:var(--line)}
+html[data-theme="dark"] h2{color:#fff}
+html[data-theme="dark"] .prose p{color:var(--ink-2)}
+html[data-theme="dark"] .facts li,
+html[data-theme="dark"] .pacc-card,
+html[data-theme="dark"] .kpi-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .cert-card,
+html[data-theme="dark"] .proj,
+html[data-theme="dark"] .ach li,
+html[data-theme="dark"] .impact-card,
+html[data-theme="dark"] .tags li{background:#102a49;border-color:var(--line);color:var(--ink-2)}
+html[data-theme="dark"] .facts li{border-inline-start-color:var(--gold)}
+html[data-theme="dark"] .job-head h3,
+html[data-theme="dark"] .pacc-card h3,
+html[data-theme="dark"] .card-body h3,
+html[data-theme="dark"] .kpi-card h3,
+html[data-theme="dark"] .comp-col h3,
+html[data-theme="dark"] .proj h3,
+html[data-theme="dark"] .cert-card h4{color:#fff}
+html[data-theme="dark"] .card-body p,
+html[data-theme="dark"] .pacc-card p,
+html[data-theme="dark"] .kpi-def,
+html[data-theme="dark"] .proj-spec dd,
+html[data-theme="dark"] .cert-card .issuer{color:var(--ink-2)}
+html[data-theme="dark"] .kpi-calc{background:#0c2140;border-color:var(--line);color:var(--ink-2)}
+html[data-theme="dark"] .job-scope li,
+html[data-theme="dark"] .focus-row li,
+html[data-theme="dark"] .proj-badge{color:#e2c184}
+html[data-theme="dark"] .cert-card .thumb{background:#0c2140;border-color:var(--line)}
+html[data-theme="dark"] .cert-card .thumb img{background:#fff}
+html[data-theme="dark"] .tags li.tag-hl{background:var(--gold);border-color:var(--gold);color:#0a1a2f}
+html[data-theme="dark"] .note-line{color:#93a5ba}
+html[data-theme="dark"] .subhead{color:#93a5ba}
+html[data-theme="dark"] .skip{background:var(--gold);color:#0a1a2f}
+html[data-theme="dark"] .card-link{color:#a9c6e8}
+html[data-theme="dark"] .btn{color:var(--navy)}
+html[data-theme="dark"] .btn.outline{color:var(--gold-2)}
+html[data-theme="dark"] .btn.ghost{color:#fff}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .brand:hover{color:#fff}
+html[data-theme="dark"] .cert-card .dl{background:var(--gold-soft);color:#e2c184}
+html[data-theme="dark"] .cert-card .verify{color:#a9c6e8}
+@media print{.theme-toggle{display:none!important}}
