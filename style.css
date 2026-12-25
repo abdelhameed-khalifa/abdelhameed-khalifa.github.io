@@ -98,7 +98,7 @@ a:hover{color:var(--gold)}
 .lede{margin:0 0 10px;font-size:17px;color:#d5dee9;max-width:70ch}
 .place{margin:20px 0 26px;font-size:14.5px;color:var(--gold-2);font-weight:600}
 .place::before{content:"\25CF";font-size:9px;vertical-align:middle;margin-inline-end:9px;color:var(--gold)}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:0;align-items:center}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;
   padding:13px 24px;border-radius:11px;font-weight:700;font-size:15px;
@@ -487,3 +487,13 @@ html[dir="rtl"] .hero-in{max-width:var(--max)}
 .card-link::after{content:"\00a0\2192"}
 html[dir="rtl"] .card-link::after{content:"\00a0\2190"}
 .card-link:hover{color:var(--gold)}
+
+/* ===== QR to the site, next to the WhatsApp button (Dec 25, 2026) ===== */
+.qr-cta{
+  display:inline-flex;align-items:center;gap:12px;
+  padding:8px 14px 8px 8px;border-radius:11px;
+  background:#fff;border:1px solid rgba(201,162,74,.5);
+}
+html[dir="rtl"] .qr-cta{padding:8px 8px 8px 14px}
+.qr-img{display:block;width:84px;height:84px;border-radius:4px}
+.qr-txt{font-size:13px;line-height:1.35;font-weight:700;color:var(--navy);max-width:160px}
