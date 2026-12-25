@@ -497,3 +497,67 @@ html[dir="rtl"] .card-link::after{content:"\00a0\2190"}
 html[dir="rtl"] .qr-cta{padding:8px 8px 8px 14px}
 .qr-img{display:block;width:84px;height:84px;border-radius:4px}
 .qr-txt{font-size:13px;line-height:1.35;font-weight:700;color:var(--navy);max-width:160px}
+
+/* ===== v11: achievements, portfolio media, KPI, skills (Dec 25, 2026) ===== */
+
+.h1-sub{display:block;margin-top:10px;font-size:.56em;font-weight:700;color:var(--gold-2);letter-spacing:0;line-height:1.2}
+.nav{gap:17px;font-size:14px}
+
+.subhead{margin:40px 0 16px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* achievements */
+.pacc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:18px}
+.pacc-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:24px 22px 26px;transition:transform .15s ease,box-shadow .15s ease}
+.pacc-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,26,47,.10)}
+.pacc-ico{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:var(--navy);margin-bottom:14px}
+.pacc-ico svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pacc-card h3{margin:0 0 8px;font-size:17px;font-weight:700;color:var(--navy)}
+.pacc-card p{margin:0;font-size:15px;color:var(--ink-2)}
+
+/* job scope chips */
+.job-scope{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+.job-scope li{font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--gold-soft);color:#7a5a1c;border:1px solid rgba(201,162,74,.35)}
+
+/* portfolio media */
+.pcard-media{margin:0;position:relative;background:var(--navy);border-bottom:1px solid var(--line);aspect-ratio:320/150;overflow:hidden}
+.pcard-media svg,.pcard-media img{display:block;width:100%;height:100%}
+.pcard-media img{object-fit:cover}
+
+/* KPI */
+.kpi-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:18px}
+.kpi-card{background:#fff;border:1px solid var(--line);border-inline-start:3px solid var(--gold);border-radius:14px;padding:22px 22px 20px}
+.kpi-card h3{margin:0 0 8px;font-size:16.5px;font-weight:700;color:var(--navy)}
+.kpi-def{margin:0;font-size:14.5px;color:var(--ink-2)}
+.kpi-calc{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:var(--paper-2);border:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
+.kpi-calc span{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+
+/* skills highlight */
+.tags li.tag-hl{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+.tags li.tag-hl:hover{background:var(--navy-3);border-color:var(--gold);color:#fff}
+
+@media (min-width:640px){
+  .pacc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1000px){
+  .pacc{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .comp{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  .nav{flex-wrap:nowrap;overflow-x:auto;gap:6px 16px;padding-bottom:6px}
+  .nav a{flex:0 0 auto}
+}
+@media print{
+  .pcard-media{display:none!important}
+}
+
+/* mobile nav: horizontal strip with an edge fade so the cut-off is readable as scrollable */
+@media (max-width:720px){
+  .nav{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent);
+       mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent);
+       scroll-snap-type:x proximity}
+  .nav a{scroll-snap-align:start}
+  html[dir="rtl"] .nav{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent);
+       mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent)}
+}
