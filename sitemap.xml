@@ -184,6 +184,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/camp-supervisor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/camp-supervisor.html"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/camp-supervisor-en.html"/>
   </url>
   <url>
     <loc>https://abdelhameed-khalifa.github.io/mohammat-amin-makhzan.html</loc>
@@ -192,6 +193,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/mohammat-amin-makhzan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/mohammat-amin-makhzan.html"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/storekeeper-duties-en.html"/>
   </url>
   <url>
     <loc>https://abdelhameed-khalifa.github.io/abc-analysis.html</loc>
@@ -200,6 +202,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/abc-analysis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/abc-analysis.html"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/abc-analysis-en.html"/>
   </url>
   <url>
     <loc>https://abdelhameed-khalifa.github.io/slow-moving-inventory.html</loc>
@@ -224,6 +227,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/interview-amin-makhzan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/interview-amin-makhzan.html"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/storekeeper-interview-en.html"/>
   </url>
   <url>
     <loc>https://abdelhameed-khalifa.github.io/food-cost-camps.html</loc>
@@ -232,5 +236,41 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/food-cost-camps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/food-cost-camps.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/camp-supervisor-en.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/camp-supervisor-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/camp-supervisor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/camp-supervisor-en.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/storekeeper-duties-en.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/storekeeper-duties-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/mohammat-amin-makhzan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/storekeeper-duties-en.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/abc-analysis-en.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/abc-analysis-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/abc-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/abc-analysis-en.html"/>
+  </url>
+  <url>
+    <loc>https://abdelhameed-khalifa.github.io/storekeeper-interview-en.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelhameed-khalifa.github.io/storekeeper-interview-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/interview-amin-makhzan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/storekeeper-interview-en.html"/>
   </url>
 </urlset>
