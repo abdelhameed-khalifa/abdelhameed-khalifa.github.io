@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كارت الصنف على الإكسل: خطوة بخطوة + ملف جاهز | عبدالحميد محمد</title>
+<meta name="description" content="إزاي تعمل كارت صنف على الإكسل: خلية كود بقائمة منسدلة، الاسم والسعر بـ VLOOKUP، الرصيد بـ SUMIFS، والقيمة وأيام التغطية — بمثال محسوب من ملف تمارين فيه 45 صنفًا.">
+<meta name="author" content="عبدالحميد محمد عبدالحميد">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0a1a2f">
+<meta name="google-site-verification" content="st7im5ANT9SuCmPHtGCjKB-gQJ9FyzlwyfoRlP_IFGg" />
+<link rel="canonical" href="https://abdelhameed-khalifa.github.io/kart-sinf-excel.html">
+<link rel="alternate" hreflang="ar" href="https://abdelhameed-khalifa.github.io/kart-sinf-excel.html">
+<link rel="alternate" hreflang="x-default" href="https://abdelhameed-khalifa.github.io/kart-sinf-excel.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="كارت الصنف على الإكسل: خطوة بخطوة + ملف جاهز | عبدالحميد محمد">
+<meta property="og:description" content="إزاي تعمل كارت صنف على الإكسل: خلية كود بقائمة منسدلة، الاسم والسعر بـ VLOOKUP، الرصيد بـ SUMIFS، والقيمة وأيام التغطية — بمثال محسوب من ملف تمارين فيه 45 صنفًا.">
+<meta property="og:url" content="https://abdelhameed-khalifa.github.io/kart-sinf-excel.html">
+<meta property="og:image" content="https://abdelhameed-khalifa.github.io/assets/img/og-ar-1200x630.jpg">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="عبدالحميد محمد عبدالحميد">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كارت الصنف على الإكسل: خطوة بخطوة + ملف جاهز | عبدالحميد محمد">
+<meta name="twitter:description" content="إزاي تعمل كارت صنف على الإكسل: خلية كود بقائمة منسدلة، الاسم والسعر بـ VLOOKUP، الرصيد بـ SUMIFS، والقيمة وأيام التغطية — بمثال محسوب من ملف تمارين فيه 45 صنفًا.">
+<meta name="twitter:image" content="https://abdelhameed-khalifa.github.io/assets/img/og-ar-1200x630.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=14">
+<script>try{var t=localStorage.getItem("ah-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "كارت الصنف على الإكسل: خطوة بخطوة",
+  "description": "إزاي تعمل كارت صنف على الإكسل: خلية كود بقائمة منسدلة، الاسم والسعر بـ VLOOKUP، الرصيد بـ SUMIFS، والقيمة وأيام التغطية — بمثال محسوب من ملف تمارين فيه 45 صنفًا.",
+  "inLanguage": "ar",
+  "url": "https://abdelhameed-khalifa.github.io/kart-sinf-excel.html",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "author": {
+    "@type": "Person",
+    "@id": "https://abdelhameed-khalifa.github.io/#person",
+    "name": "عبدالحميد محمد عبدالحميد",
+    "jobTitle": "أخصائي سلاسل إمداد وإدارة مخازن",
+    "url": "https://abdelhameed-khalifa.github.io/ar.html",
+    "image": "https://abdelhameed-khalifa.github.io/assets/img/abdelhameed.jpg",
+    "sameAs": [
+      "https://www.linkedin.com/in/abdelhameed-mohamed-042301394",
+      "https://github.com/abdelhameed-khalifa"
+    ],
+    "knowsAbout": [
+      "إدارة المخازن",
+      "ضبط المخزون",
+      "تحليل ABC",
+      "حدود إعادة الطلب",
+      "إكسل متقدم",
+      "Nama Soft ERP",
+      "سلاسل الإمداد"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "@id": "https://abdelhameed-khalifa.github.io/#person",
+    "name": "عبدالحميد محمد عبدالحميد",
+    "jobTitle": "أخصائي سلاسل إمداد وإدارة مخازن",
+    "url": "https://abdelhameed-khalifa.github.io/ar.html",
+    "image": "https://abdelhameed-khalifa.github.io/assets/img/abdelhameed.jpg",
+    "sameAs": [
+      "https://www.linkedin.com/in/abdelhameed-mohamed-042301394",
+      "https://github.com/abdelhameed-khalifa"
+    ],
+    "knowsAbout": [
+      "إدارة المخازن",
+      "ضبط المخزون",
+      "تحليل ABC",
+      "حدود إعادة الطلب",
+      "إكسل متقدم",
+      "Nama Soft ERP",
+      "سلاسل الإمداد"
+    ]
+  },
+  "mainEntityOfPage": "https://abdelhameed-khalifa.github.io/kart-sinf-excel.html",
+  "image": "https://abdelhameed-khalifa.github.io/assets/img/og-ar-1200x630.jpg",
+  "about": "كارت الصنف وإدارة المخزون على الإكسل"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "الرئيسية",
+      "item": "https://abdelhameed-khalifa.github.io/ar.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "دليل المخازن",
+      "item": "https://abdelhameed-khalifa.github.io/learn.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "كارت الصنف على الإكسل",
+      "item": "https://abdelhameed-khalifa.github.io/kart-sinf-excel.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "إيه الفرق بين VLOOKUP وSUMIFS في الكارت؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VLOOKUP بتجيب معلومة ثابتة عن الصنف من شيت الأصناف: الاسم، الوحدة، السعر. وSUMIFS بتجمع أرقام متحركة من شيت الحركات: الرصيد. لو استخدمت VLOOKUP للرصيد، هتفضل شايف رقم قديم لحد ما تحدّثه بإيدك."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "الكارت بيشتغل لو عندي مئات الأصناف؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "آه. نفس المعادلة بتنزل على كل الأصناف، والفرق الوحيد إن نطاق القائمة المنسدلة بيكبر. الكارت واحد بس، مش كارت لكل صنف: بتختار الكود وكل حاجة بتتغير."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "الأرقام في المثال من مخزن حقيقي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "لا. من ملف التمارين، وكل الأصناف والأسعار فيه توضيحية للتدريب (45 صنفًا و822 حركة). تقدر تنزّله وتطابق نفس الأرقام."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="ar.html" aria-label="الرئيسية">
+      <span class="mark notranslate" translate="no">AM</span>
+      <span class="brand-txt">عبدالحميد<em>عمليات وسلاسل إمداد</em></span>
+    </a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="learn.html">دليل المخازن</a>
+      <a href="inventory-excel-course.html">الكورس</a>
+      <a href="inventory-excel-templates.html">القوالب</a>
+      <a href="ar.html#about">نبذة</a>
+      <a href="ar.html#contact">تواصل</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch between light and dark mode" aria-pressed="false" title="Light / dark">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg>
+      </button>
+      <a class="lang" href="index.html" lang="en" hreflang="en"><span class="notranslate" translate="no">English</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<style>
+.art-step{margin:0 0 34px}
+.art-step h3{margin:0 0 10px;font-size:18px;color:var(--navy)}
+html[data-theme="dark"] .art-step h3{color:#fff}
+.art-code{
+  direction:ltr;text-align:left;background:#0a1a2f;color:#e8eef7;
+  padding:14px 16px;border-radius:10px;margin:0 0 14px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:14px;line-height:1.7;overflow-x:auto;white-space:pre;
+}
+.art-code .cm{color:#93a5ba}
+.art-tip{margin:0 0 18px;padding:12px 14px;border-inline-start:3px solid var(--gold);
+  background:var(--paper-2);border-radius:8px;font-size:14.5px;color:var(--ink-2)}
+</style>  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="crumb"><a href="ar.html">الرئيسية</a> › <a href="learn.html">دليل المخازن</a> › <span>كارت الصنف</span></p>
+        <p class="eyebrow">شرح عملي — إكسل</p>
+        <h1>كارت الصنف على الإكسل: خطوة بخطوة</h1>
+        <p class="role">من كود الصنف لشاشة واحدة فيها الرصيد والقيمة وأيام التغطية</p>
+        <p class="lede">كارت الصنف أول حاجة بيسأل عنها أي حد في المخزن: الصنف ده كام؟ آخر حركة إمتى؟ محتاجين نطلب منه؟ الكارت بيجمع التلاتة في شاشة واحدة بتتغير بمجرد ما تختار الكود.</p>
+        <p class="lede">الشرح ده بنفس خطوات الدرس 3.2 من الكورس، وبأرقام من ملف التمارين (45 صنفًا) عشان تنزّل الملف وتطابق النتيجة بنفسك.</p>
+        <p class="place">مستوى: إكسل أساسي · الأدوات: قائمة منسدلة، VLOOKUP، SUMIFS، فلتر</p>
+        <p class="actions">
+          <a class="btn" href="inventory-excel-templates.html">نزّل ملف التمارين</a>
+          <a class="btn outline" href="inventory-excel-course.html">الكورس كامل</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2><span class="kicker">01</span> كارت الصنف يعني إيه</h2>
+      <div class="prose">
+        <p>في المخزن، أي سؤال عن صنف بيتحول لرقمين: كام في المخزن، وكام بيتحرك. الكارت بيجيب الرقمين في شاشة واحدة: تختار الكود من قائمة، فيظهرلك اسم الصنف ووحدته وسعره ورصيده وقيمته ومتوسط استهلاكه وأيام التغطية.</p>
+        <p>بدون كارت، الإجابة عن «الصنف ده كام؟» بتبقى بحث في جدول حركات طويل، أو سؤال لحد تاني، أو رقم من الذاكرة — والتلاتة مصادر غلط. الكارت بيحوّل السؤال لضغطة واحدة.</p>
+        <p>وفايدة تانية أقل وضوحًا: الكارت بيخليك تشوف الأصناف اللي «شكلها موجودة» وبتخلص بسرعة. أيام التغطية لوحدها بتقولك إن الصنف ده محتاج طلب قبل ما يخلص، من غير ما تفتح تقرير.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap">
+      <h2><span class="kicker">02</span> اللي محتاجه قبل ما تبدأ</h2>
+      <ul class="ach">
+        <li><strong>شيت الأصناف:</strong> كود، اسم، وحدة أساسية، سعر. من غير كود موحّد لكل صنف، الكارت مش هيشتغل صح.</li>
+        <li><strong>شيت الحركات:</strong> كل حركة بسطرها — التاريخ، كود الصنف، النوع (استلام/صرف/تسوية)، الكمية، وعمود <strong>«الأثر»</strong>: الداخل بالموجب والخارج بالسالب.</li>
+        <li><strong>خلية واحدة للكود</strong> في شيت الكارت، عليها قائمة منسدلة من أكواد الأصناف. دي المدخل الوحيد في الكارت.</li>
+      </ul>
+      <div class="art-tip">عمود «الأثر» هو أهم حاجة في الشيت كله. لو نسيته، SUMIFS هتجمع كميات داخلة وخارجة بنفس الإشارة، والرصيد هيطلع أكبر من الحقيقة — وده غلط بيعدّي شهور من غير ما حد يلاحظ.</div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2><span class="kicker">03</span> الخطوات</h2>
+      <p class="lead">ست خطوات. في كل خطوة، العمود أو النطاق بيتعدل على شيتك — الأسماء هنا هي نفس أسماء الشيتات في ملف التمارين.</p>
+
+      <div class="art-step">
+        <h3>1. خلية الكود بقائمة منسدلة</h3>
+        <p>في شيت الكارت، اعمل خلية للكود (مثلًا <bdi>B2</bdi>)، وبعدين من <span class="notranslate" translate="no">Data</span> ← <span class="notranslate" translate="no">Data Validation</span> ← <span class="notranslate" translate="no">List</span> اختار عمود الأكواد في شيت الأصناف. كده أي حد بيستخدم الكارت مش هيقدر يكتب كود غلط.</p>
+        <pre class="art-code">Source: =الأصناف!$A$2:$A$46   <span class="cm">' 45 صنفًا في ملف التمارين</span></pre>
+      </div>
+
+      <div class="art-step">
+        <h3>2. الاسم والوحدة والسعر بـ VLOOKUP</h3>
+        <p>تلات خلايا، كل واحدة بترجع عمود مختلف من شيت الأصناف. رقم العمود بيتحسب من أول عمود في الشيت (الكود = 1).</p>
+        <pre class="art-code">=VLOOKUP($B$2, الأصناف!$A:$E, 2, FALSE)   <span class="cm">' الاسم</span>
+=VLOOKUP($B$2, الأصناف!$A:$E, 3, FALSE)   <span class="cm">' الوحدة</span>
+=VLOOKUP($B$2, الأصناف!$A:$E, 4, FALSE)   <span class="cm">' السعر</span></pre>
+        <p>لو ظهرلك <bdi>#N/A</bdi> يبقى الكود مش موجود في شيت الأصناف — وده في حد ذاته معلومة مفيدة، مش خطأ في المعادلة.</p>
+      </div>
+
+      <div class="art-step">
+        <h3>3. الرصيد بـ SUMIFS</h3>
+        <p>الرصيد مش رقم بيتكتب، هو نتيجة. المعادلة بتجمع عمود «الأثر» بشرط إن كود الصنف يساوي الكود اللي في الكارت.</p>
+        <pre class="art-code">=SUMIFS(الحركات!$F:$F, الحركات!$C:$C, $B$2)
+<span class="cm">' F = عمود الأثر | C = عمود كود الصنف</span></pre>
+        <p>سطر واحد بينزل على كل الأصناف، وبيتحدث لوحده مع كل حركة جديدة. أي رقم رصيد مكتوب بالإيد هيكذب أول ما تتحرك حركة.</p>
+      </div>
+
+      <div class="art-step">
+        <h3>4. القيمة</h3>
+        <p>قيمة الصنف = رصيده × سعره. متحسبهاش لوحدها، خد السعر من خلية VLOOKUP عشان أي تغيير في السعر يمشي على القيمة والقيمة الإجمالية للمخزون كلها.</p>
+        <pre class="art-code">=B6*B5   <span class="cm">' الرصيد × السعر</span></pre>
+      </div>
+
+      <div class="art-step">
+        <h3>5. حركات الصنف بس</h3>
+        <p>آخر جزء في الكارت: جدول الحركات مفلتر على كود الصنف المختار. الفلتر العادي بيعمل ده في ثانية، وفي الإصدارات الحديثة:</p>
+        <pre class="art-code">=FILTER(الحركات, الحركات!$C:$C=$B$2, "مفيش حركات")   <span class="cm">' Excel 365 / 2021</span></pre>
+      </div>
+
+      <div class="art-step">
+        <h3>6. أيام التغطية</h3>
+        <p>التغطية = الرصيد ÷ متوسط الاستهلاك اليومي. ومتوسط الاستهلاك اليومي = إجمالي الصرف في الفترة ÷ عدد أيام الفترة (الصرف في ملف التمارين أثره سالب، فبناخد القيمة المطلقة).</p>
+        <pre class="art-code">متوسط الاستهلاك اليومي = ABS(إجمالي الصرف) / عدد الأيام
+أيام التغطية          = الرصيد / متوسط الاستهلاك اليومي</pre>
+        <p>الرقم ده هو اللي بيقولك «محتاجين نطلب منه؟» قبل ما تشوفه ناقص على الرف.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap">
+      <h2><span class="kicker">04</span> مثال محلول</h2>
+      <div class="prose">
+        <p>في ملف التمارين، اختار الصنف <bdi>FD-021</bdi> (عصير بودرة) في خلية الكود. النتيجة:</p>
+      </div>
+      <ul class="take-list">
+        <li>السعر: 70 جنيه</li>
+        <li>الرصيد: 151.7 كجم</li>
+        <li>القيمة: 10,619 جنيه</li>
+        <li>متوسط الاستهلاك: 5.46 كجم/يوم</li>
+        <li>أيام التغطية: 27.8 يوم</li>
+      </ul>
+      <div class="prose">
+        <p>الرقم الأخير لوحده بيقولك إن الصنف ده محتاج متابعة: أقل من شهر تغطية، ولو الاستهلاك زاد شوية هيخلص قبل ما يوصل الطلب. نفس الكارت على صنف بطيء الحركة هيوريك تغطية طويلة — وده أول مؤشر على مخزون راكد محتاج قرار.</p>
+      </div>
+      <p class="course-note">الأرقام دي من ملف التمارين، وكل الأصناف والأسعار فيه توضيحية للتدريب — مش بيانات مخزن حقيقي.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2><span class="kicker">05</span> أخطاء شائعة</h2>
+      <ul class="ach">
+        <li><strong>رصيد مكتوب بالإيد:</strong> أول حركة جديدة تكذّبه. خليه دائمًا SUMIFS على الحركات.</li>
+        <li><strong>عمود أثر بإشارة واحدة:</strong> لو الصرف اتسجل بالموجب، الرصيد هيكبر بدل ما يقل. الأثر لازم يكون موجب للداخل وسالب للخارج.</li>
+        <li><strong>خلط الوحدات:</strong> 4 شكاير مش 4 كجم. خزّن بالوحدة الأساسية وحوّل عند الإدخال، وإلا القيمة كلها هتطلع غلط.</li>
+        <li><strong>مقارنة الفعلي بدفتري متحرك:</strong> اقفل الحركة في يوم الجرد أو سجّل وقت القفل، وإلا الفرق هيطلع غلط وتضيّع وقتك في تحقيق مش حقيقي.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap">
+      <h2><span class="kicker">06</span> التحميل والكورس</h2>
+      <p class="lead">نزّل ملف التمارين وطبّق الخطوات، وقارن بالحلول. الفرق بينهم هو أسرع طريقة تتعلم.</p>
+        <div class="dl-grid">
+          <a class="dl-card" href="assets/courses/inventory-excel/inventory-excel-curriculum.pdf" download>
+            <span class="dl-kind">PDF</span>
+            <span class="dl-name">المادة العلمية</span>
+            <span class="dl-meta">25 صفحة &middot; 22 درساً &middot; 481 كيلوبايت</span>
+            <span class="dl-go">تحميل</span>
+          </a>
+          <a class="dl-card" href="assets/courses/inventory-excel/inventory-excel-exercises.xlsx" download>
+            <span class="dl-kind">XLSX</span>
+            <span class="dl-name">ملف التمارين</span>
+            <span class="dl-meta">11 شيت &middot; بيانات توضيحية &middot; 65 كيلوبايت</span>
+            <span class="dl-go">تحميل</span>
+          </a>
+          <a class="dl-card" href="assets/courses/inventory-excel/inventory-excel-solutions.xlsx" download>
+            <span class="dl-kind">XLSX</span>
+            <span class="dl-name">ملف الحلول بالمعادلات</span>
+            <span class="dl-meta">11 شيت &middot; لوحة مؤشرات &middot; 99 كيلوبايت</span>
+            <span class="dl-go">تحميل</span>
+          </a>
+          <a class="dl-card" href="assets/courses/inventory-excel/inventory-excel-movements-sample.csv" download>
+            <span class="dl-kind">CSV</span>
+            <span class="dl-name">ملف تصدير تجريبي</span>
+            <span class="dl-meta">تصدير مش نضيف &middot; 822 حركة &middot; 55 كيلوبايت</span>
+            <span class="dl-go">تحميل</span>
+          </a>
+        </div>
+
+      <ul class="cards" style="margin-top:26px">
+        <li class="card">
+          <div class="card-body">
+            <h3>كورس إدارة المخزون على Excel</h3>
+            <p>الوحدة 3 كلها عن الرصيد وكارت الصنف، ومعاها 8 وحدات تانية.</p>
+            <a class="card-link" href="inventory-excel-course.html">اقرأ المزيد</a>
+          </div>
+        </li>
+        <li class="card">
+          <div class="card-body">
+            <h3>قوالب إكسل للمخازن</h3>
+            <p>شرح الملفات الأربعة وإزاي تحوّلها لشيت مخزنك.</p>
+            <a class="card-link" href="inventory-excel-templates.html">اقرأ المزيد</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="band contact-band">
+    <div class="wrap">
+      <h2><span class="kicker">تواصل</span> للتواصل</h2>
+      <p class="lead">لو عندك سؤال في الكورس أو الملفات، أو محتاج مساعدة في تطبيقها على مخزنك، ابعتلي. أسرع وسيلة واتساب.</p>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:abdelhameedmhamed@gmail.com">
+          <span class="ci-label">البريد الإلكتروني</span>
+          <span class="ci-value" dir="ltr"><span class="notranslate" translate="no">abdelhameedmhamed@gmail.com</span></span>
+        </a>
+        <a class="contact-item wa-item" href="https://wa.me/201281939822" target="_blank" rel="noopener" aria-label="واتساب: 01281939822">
+          <span class="ci-label">واتساب</span>
+          <span class="ci-value" dir="ltr"><span class="notranslate" translate="no">01281939822</span></span>
+        </a>
+        <a class="contact-item" href="https://www.linkedin.com/in/abdelhameed-mohamed-042301394" target="_blank" rel="noopener">
+          <span class="ci-label">لينكد إن</span>
+          <span class="ci-value" dir="ltr"><span class="notranslate" translate="no">in/abdelhameed-mohamed-042301394</span></span>
+        </a>
+        <div class="contact-item">
+          <span class="ci-label">المكان</span>
+          <span class="ci-value">قنا، مصر</span>
+        </div>
+      </div>
+      <p class="actions">
+        <a class="btn" href="assets/cv/Abdelhameed-CV-AR.pdf" download>تحميل السيرة الذاتية</a>
+        <a class="btn outline" href="ar.html#certificates">كل الشهادات</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>عبدالحميد محمد عبدالحميد &middot; عمليات وسلاسل إمداد</p>
+    <p class="small"><a href="ar.html">الرئيسية</a> &middot; <a href="learn.html">دليل المخازن</a> &middot; <a href="index.html" lang="en" hreflang="en"><span class="notranslate" translate="no">English version</span></a> &middot; آخر تحديث: ديسمبر<span class="notranslate" translate="no"> 2026</span></p>
+  </div>
+</footer>
+
+<a class="cv-sticky" href="assets/cv/Abdelhameed-CV-AR.pdf" download>تحميل السيرة الذاتية</a>
+<script>
+(function(){var b=document.getElementById('themeToggle');if(!b)return;
+function s(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.setAttribute('aria-pressed',d?'true':'false');}
+s();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
+if(d){document.documentElement.removeAttribute('data-theme');}else{document.documentElement.setAttribute('data-theme','dark');}
+try{localStorage.setItem('ah-theme',d?'light':'dark');}catch(e){}s();});})();
+</script>
+  <!-- GoatCounter analytics (cookieless) -->
+  <script data-goatcounter="https://abdelhameed.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
