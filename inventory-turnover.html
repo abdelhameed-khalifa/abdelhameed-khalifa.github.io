@@ -244,6 +244,56 @@
     </div>
   </section>
 
+  <section class="band alt" id="calculator">
+    <div class="wrap">
+      <h2><span class="kicker">حاسبة</span> احسب الدوران من أرقامك</h2>
+      <p class="lead">أدخل أرقامك، وستظهر لك حاسبة معدل الدوران وأيام المخزون.</p>
+      <style>
+      .calc{display:grid;gap:14px;grid-template-columns:1fr;max-width:560px}
+      @media(min-width:720px){.calc{grid-template-columns:1fr 1fr}}
+      .calc label{display:block;font-size:14px;margin-bottom:6px;color:var(--ink-2)}
+      .calc input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--paper)}
+      .calc-out{margin-top:18px;background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+      .calc-out strong{font-size:22px;color:var(--navy);display:block;margin-top:4px}
+      html[data-theme="dark"] .calc-out strong{color:#fff}
+      </style>
+      <div class="calc">
+        <div><label for="cogs">تكلفة البضاعة المستخدمة في الفترة</label><input id="cogs" type="number" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="open">قيمة المخزون أول الفترة</label><input id="open" type="number" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="close">قيمة المخزون آخر الفترة</label><input id="close" type="number" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="days">عدد أيام الفترة (الافتراضي 365)</label><input id="days" type="number" min="1" step="1" value="365" inputmode="numeric"></div>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <span>متوسط قيمة المخزون</span><strong id="avgOut">—</strong>
+        <span style="display:block;margin-top:12px">معدل دوران المخزون</span><strong id="turnOut">—</strong>
+        <span style="display:block;margin-top:12px">أيام المخزون</span><strong id="daysOut">—</strong>
+      </div>
+      <p style="margin-top:14px;font-size:14px;color:var(--ink-2)">الحساب يتم داخل متصفحك، والأرقام لا تُرسل إلى أي مكان. متوسط المخزون هنا = (أول الفترة + آخر الفترة) ÷ 2.</p>
+      <script>
+      (function(){
+        var ids=["cogs","open","close","days"];
+        function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:null;}
+        function fmt(x){return (Math.round(x*100)/100).toLocaleString("ar-EG");}
+        function calc(){
+          var c=num("cogs"),o=num("open"),cl=num("close"),d=num("days")||365;
+          var a=(o===null||cl===null)?null:(o+cl)/2;
+          document.getElementById("avgOut").textContent = a===null?"—":fmt(a);
+          if(a&&a>0&&c!==null&&c>=0){
+            var t=c/a;
+            document.getElementById("turnOut").textContent = t>0?fmt(t)+" مرة":"—";
+            document.getElementById("daysOut").textContent = t>0?fmt(d/t)+" يوم":"—";
+          } else {
+            document.getElementById("turnOut").textContent="—";
+            document.getElementById("daysOut").textContent="—";
+          }
+        }
+        ids.forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+        calc();
+      })();
+      </script>
+    </div>
+  </section>
+
   <section class="band">
     <div class="wrap">
       <h2><span class="kicker">05</span> إزاي تحسبه من شيت واحد</h2>
