@@ -36,12 +36,16 @@
 
   function mount() {
     var box = build();
+    var holder = document.createElement("div");
+    holder.className = "vc-holder";
+    holder.style.cssText = "width:100%;text-align:center;padding:2px 0 10px";
+    holder.appendChild(box);
     var footer = document.querySelector("footer");
     if (footer) {
-      footer.appendChild(box);
+      footer.appendChild(holder);
     } else {
       var main = document.querySelector("main") || document.body;
-      main.appendChild(box);
+      main.appendChild(holder);
     }
     return box;
   }
